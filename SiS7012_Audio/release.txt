@@ -1,0 +1,108 @@
+1.01.03 
+	. fix XP HCT10.0 verifier blue screen problem, base on 1.00 driver
+
+101_04  . add SUBSYS_0A371019, 0A391019~0A461019, A563270F, A564270F 
+
+101_05	. Add Abit SVID/SSID: 147b/c103
+	. Fix HCT verifier bug
+
+101_08	. Fix a Hw bug ( DSoundDrv32 Hang problem )
+ 
+101_09  . Add ECS SSID: 6000-6030
+
+101a_00
+	. Work around PCTel modem driver S1/S3 problem
+	. Fix HCT WaveDrv32 9.12 random fail problem
+
+102_00
+        . add SUBSYS_C103147B 
+	. Add SVID:1019h ,SSID 6000 ~ 6030
+	. Add SVID/SSID : 1565/00F0
+	. Add SVID:1584, SSID 5010,5011,5012,5013,5020,5021,5022,5023
+	. Add SVID/SSID : 14A4/2153
+
+102_00_1
+	. ADD SVID/SSID: 156D/B928
+
+102_01	. Add SVID/SSID: 1043/8078
+	. Add SVID/SSID: 1462/5580
+	. Add SVID: 270F, SSID:A941,A951
+	. Add SVID/SSID: 1297/A440
+	. Add SVID/SSID: 156D/B901
+	. Fix S1 Analog CD problem
+	. Change unist2k.exe string "2000" as "XP"
+
+102_02	. Add SVID/SSID: 1043/805E, 1043/806A,1043/8072,1043/8076
+	. Add SVID/SSID: 107D/0650, 107D/0740
+	. Add SVID/SSID: 1565/00F1
+	. Add SVID/SSID: 15BD/3000, 15BD/3001
+	. Add SVID/SSID: 1631/2007
+
+102_03	. Add SVID/SSID: 1019/0F05, 1019/1801~1820
+	. Add SVID/SSID: 1043/8061
+	. Add SVID/SSID: 14CD/0650
+	. Add SVID/SSID: 1584/5100~5103, 1584/5200~5203
+
+102_04  . Add section [ASUS], [NEC], [Uniwill], [USI] (with Interfaces&Services)
+        . Add section [SiS7012_OEM1.AddReg], [SiS7012_OEM2.AddReg]
+                      [SiS7012_OEM3.AddReg]
+        . Some vendor configuration change either to
+          ASUS, NEC, Uniwill or USI
+
+103_02  . Add A3D feature and using new A3D.dll
+        . Add SVID/SSID: 1558/4201, 168F/0005, 103C/0020
+        . Set vendor configuration and add each section
+          Set Default Mono Out & Headphones & Mic2 without controller
+          Special_setting
+          [ASUS] Suport 7012_SDPIF, Mic2
+             1043/805E, 1043/8061, 1043/806A, 1043/8072, 1043/8076
+          [DFI] Suport Mic2, Headhpone
+             15BD/3000, 15BD/3001
+          [KDS] Suport CODEC_SDPIF, Mic2, Headhpone
+             0005/168F
+          [Leadtek] Suport 7012_SDPIF, Mic2, Headhpone
+             107D/0650
+          [NEC] Suport CODEC_SDPIF, Mic2, Headhpone
+             4201/1558, 1631/2007
+          [Un0] Suport Mic2, Headhpone, enable Mic 20db
+             1584/5101, 1584/5103, 1584/5201, 1584/5203
+          [Un1] Suport 7012_SDPIF, Mic2, Headhpone, enable Mic 20db
+             1584/5100, 1584/5200, 14A4/2153
+          [Un2] Suport CODEC_SDPIF, Mic2, Headhpone, enable Mic 20db
+             1584/5102, 1584/5202
+          [USI] Suport 7012_SDPIF, Headhpone, enable Mic 20db
+             14CD/0650
+	. Support WM9707 PCM spdif	              
+            
+103_03  . Fix no sound problem when rebooting many times
+	. Fix Realtek & Sigmatel codec Pop-noise problem when pause & resume
+	. Fix spdif problem when cold-reset
+	. Fix S1/S3 CD mute problem with Modem driver
+
+103_03_01
+	. Add 270f/a566 , 270f/a567
+103_04
+	. Support CS4299 PCM spdif
+
+103b_00
+	. Fix Pop-Noise & Mute PC_Speaker for ECS 1019/0a42,0a44,1801 model
+
+103b_02
+	. Disable 4 Channel support & Mute PC_Speaker & Pop-Noise for ECS all models
+
+103b_03
+	. Fix 103b_02 WinXP driver installation unsuccessful problem
+
+103b_04
+	. Set CD-Volume & Master Volume maximun = 404 for all ECS(SVID=1019) models
+
+103b_05
+	. Support GigaByte 1458/a001, PCM volume= 707 and Headphone out
+
+103c
+	. Fix PCtel Modem reboot & S3 no sound bug
+	. Fix no sound bug on ECS 735M/B (K7S5A)
+	. Modify S3 power-down Codes
+	. Modify inf [SourceDisksFiles]/[SourceDisksNames] source number as 222
+	. Fix S3 Waiting for Call no sound problem
+	. Remove PCTel modem driver work-around codes

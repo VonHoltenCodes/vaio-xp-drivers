@@ -1,0 +1,905 @@
+;Copyright (c) 1990-2001 Microsoft Corporation All rights Reserved
+;
+;Module Name:
+;   sis7012.INF
+;
+;Abstract:
+;    INF file for installing SiS7012 WDM Driver
+
+[Version]
+Signature="$CHICAGO$"
+Class=MEDIA
+ClassGUID={4d36e96c-e325-11ce-bfc1-08002be10318}
+provider=%SiSMfg%
+;;LayoutFile=layout.inf, layout1.inf, layout2.inf
+CatalogFile=sis7012.cat
+DriverVer=01/07/2002,5.10.00.6033
+
+[SourceDisksNames]
+222=%SourceDiskName%,,,""
+
+
+[SourceDisksFiles]
+sis7012.sys=222
+sis7012.inf=222
+Uninst2k.exe=222
+a3d.dll=222
+
+[Manufacturer]
+%SiSMfg%=SiS
+
+
+[ControlFlags]
+;ExcludeFromSelect=PCI\VEN_1039&DEV_7012
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_07001019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_07011019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_07021019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_08301019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0A081019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0A141019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0A371019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0A381019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0A391019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0A401019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0A411019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0A421019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0A431019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0A441019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0A451019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0A461019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0D041019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0F051019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18011019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18021019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18031019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18041019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18051019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18061019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18071019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18081019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18091019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18101019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18111019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18121019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18131019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18141019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18151019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18161019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18171019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18181019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18191019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_18201019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60001019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60011019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60021019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60031019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60041019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60051019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60061019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60071019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60081019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60091019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60101019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60111019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60121019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60131019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60141019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60151019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60161019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60171019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60181019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60191019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60201019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60211019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60221019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60231019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60241019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60251019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60261019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60271019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60281019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60291019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60301019
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_00011039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60001039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60011039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60021039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60031039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60041039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60051039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60061039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60071039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60081039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60091039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60101039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60111039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60121039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60131039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60141039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60151039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60161039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60171039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60181039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60191039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60201039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60211039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60221039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60231039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60241039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60251039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60261039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60271039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60281039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60291039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_60301039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_70121039
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0020103C
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_805E1043
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_80611043
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_806A1043
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_80721043
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_80761043
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_80781043
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0650107D
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0740107D
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_7350107D
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_7148109F
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_A4401297
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_102813BD
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_A0001458
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_A0011458
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_55801462
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_C103147B
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_215314A4
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_065014CD
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_90191509
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_901A1509
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_42011558
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_00F01565
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_00F11565
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_B901156D
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_B928156D
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_50101584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_50111584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_50121584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_50131584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_50201584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_50211584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_50221584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_50231584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_51001584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_51011584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_51021584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_51031584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_52001584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_52011584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_52021584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_52031584
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_300015BD
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_300115BD
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_20071631
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_0005168F
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_A563270F
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_A564270F
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_A566270F
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_A567270F
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_A941270F
+ExcludeFromSelect=PCI\VEN_1039&DEV_7012&SUBSYS_A951270F
+
+[SiS]
+%SiS7012.DeviceDesc%=SiS7012,  PCI\VEN_1039&DEV_7012
+%SiS7012.DeviceDesc%=SiS7012,   PCI\VEN_1039&DEV_7012&SUBSYS_8127104D
+%SiS7012.DeviceDesc%=SiS7012,   PCI\VEN_1039&DEV_7012&SUBSYS_00011039
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_07001019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_07011019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_07021019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_08301019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0A081019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0A141019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0A371019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0A381019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0A391019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0A401019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0A411019
+%SiS7012.DeviceDesc%=ECS1,	PCI\VEN_1039&DEV_7012&SUBSYS_0A421019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0A431019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0A441019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0A451019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0A461019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0D041019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_0F051019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18011019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18021019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18031019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18041019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18051019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18061019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18071019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18081019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18091019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18101019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18111019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18121019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18131019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18141019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18151019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18161019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18171019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18181019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18191019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_18201019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60001019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60011019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60021019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60031019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60041019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60051019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60061019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60071019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60081019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60091019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60101019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60111019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60121019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60131019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60141019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60151019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60161019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60171019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60181019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60191019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60201019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60211019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60221019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60231019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60241019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60251019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60261019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60271019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60281019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60291019
+%SiS7012.DeviceDesc%=ECS1,      PCI\VEN_1039&DEV_7012&SUBSYS_60301019
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_00021039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60001039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60011039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60021039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60031039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60041039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60051039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60061039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60071039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60081039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60091039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60101039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60111039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60121039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60131039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60141039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60151039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60161039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60171039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60181039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60191039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60201039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60211039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60221039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60231039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60241039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60251039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60261039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60271039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60281039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60291039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_60301039
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_70121039
+%SiS7012.DeviceDesc%=Compal,       PCI\VEN_1039&DEV_7012&SUBSYS_0020103C
+%SiS7012.DeviceDesc%=ASUS,         PCI\VEN_1039&DEV_7012&SUBSYS_805E1043
+%SiS7012.DeviceDesc%=ASUS,         PCI\VEN_1039&DEV_7012&SUBSYS_80611043
+%SiS7012.DeviceDesc%=ASUS,         PCI\VEN_1039&DEV_7012&SUBSYS_806A1043
+%SiS7012.DeviceDesc%=ASUS,         PCI\VEN_1039&DEV_7012&SUBSYS_80721043
+%SiS7012.DeviceDesc%=ASUS,         PCI\VEN_1039&DEV_7012&SUBSYS_80761043
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_80781043
+%SiS7012.DeviceDesc%=Leadtek,      PCI\VEN_1039&DEV_7012&SUBSYS_0650107D
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_0740107D
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_7350107D
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_7148109F
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_A4401297
+%SiS7012.DeviceDesc%=Mitac,        PCI\VEN_1039&DEV_7012&SUBSYS_102813BD   
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_A0001458
+%SiS7012.DeviceDesc%=GB1,      	   PCI\VEN_1039&DEV_7012&SUBSYS_A0011458
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_55801462
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_C103147B
+%SiS7012.DeviceDesc%=Un1,          PCI\VEN_1039&DEV_7012&SUBSYS_215314A4
+%SiS7012.DeviceDesc%=USI,          PCI\VEN_1039&DEV_7012&SUBSYS_065014CD
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_90191509
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_901A1509  
+%SiS7012.DeviceDesc%=NEC,          PCI\VEN_1039&DEV_7012&SUBSYS_42011558
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_00F01565
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_00F11565
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_B901156D
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_B928156D
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_50101584
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_50111584
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_50121584
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_50131584
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_50201584
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_50211584
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_50221584
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_50231584
+%SiS7012.DeviceDesc%=Un1,          PCI\VEN_1039&DEV_7012&SUBSYS_51001584
+%SiS7012.DeviceDesc%=Un0,          PCI\VEN_1039&DEV_7012&SUBSYS_51011584
+%SiS7012.DeviceDesc%=Un2,          PCI\VEN_1039&DEV_7012&SUBSYS_51021584
+%SiS7012.DeviceDesc%=Un0,          PCI\VEN_1039&DEV_7012&SUBSYS_51031584
+%SiS7012.DeviceDesc%=Un1,          PCI\VEN_1039&DEV_7012&SUBSYS_52001584
+%SiS7012.DeviceDesc%=Un0,          PCI\VEN_1039&DEV_7012&SUBSYS_52011584
+%SiS7012.DeviceDesc%=Un2,          PCI\VEN_1039&DEV_7012&SUBSYS_52021584
+%SiS7012.DeviceDesc%=Un0,          PCI\VEN_1039&DEV_7012&SUBSYS_52031584
+%SiS7012.DeviceDesc%=DFI,          PCI\VEN_1039&DEV_7012&SUBSYS_300015BD
+%SiS7012.DeviceDesc%=DFI,          PCI\VEN_1039&DEV_7012&SUBSYS_300115BD
+%SiS7012.DeviceDesc%=NEC,          PCI\VEN_1039&DEV_7012&SUBSYS_20071631
+%SiS7012.DeviceDesc%=KDS,          PCI\VEN_1039&DEV_7012&SUBSYS_0005168F
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_A563270F
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_A564270F
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_A566270F
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_A567270F
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_A941270F
+%SiS7012.DeviceDesc%=SiS7012,      PCI\VEN_1039&DEV_7012&SUBSYS_A951270F
+   
+[DestinationDirs]
+DefaultDestDir       = 10,system32\drivers ; %SystemRoot%\system32\drivers
+SiS7012.CopyList=10,system32\drivers
+Uninstall.CopyList   = 24,Progra~1\SiS7012\Uninst
+A3D.CopyList                    = 11       ; equivalent to %windir%\system32 for win2000
+
+[SiS7012]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_Disable.AddReg, NoMic2.AddReg, NoHph.AddReg,Uninstall.AddReg
+
+[ASUS]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_7012.AddReg, NoHph.AddReg ,Uninstall.AddReg
+
+[Compal]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_Disable.AddReg, NoMic2.AddReg, NoHph.AddReg,Uninstall.AddReg
+
+[DFI]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_Disable.AddReg, Uninstall.AddReg
+
+[KDS]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_CODEC.AddReg, Uninstall.AddReg
+
+[Leadtek] 
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_7012.AddReg,Uninstall.AddReg
+
+[NEC]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_CODEC.AddReg, NoMic2.AddReg, NoHph.AddReg,Uninstall.AddReg
+
+[Un0]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_Disable.AddReg, NoMic2.AddReg, Set20db.AddReg,Uninstall.AddReg
+
+[Un1]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_7012.AddReg, NoMic2.AddReg, Set20db.AddReg,Uninstall.AddReg
+
+[Un2]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_CODEC.AddReg, NoMic2.AddReg, Set20db.AddReg,Uninstall.AddReg
+
+[USI]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_7012.AddReg, NoMic2.AddReg,Uninstall.AddReg
+
+[Mitac]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_7012.AddReg,  NoMic2.AddReg, NoHph.AddReg,Uninstall.AddReg
+
+[ECS1]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_Disable.AddReg, NoMic2.AddReg, NoHph.AddReg,MutePCBeep.AddReg,Uninstall.AddReg
+
+[GB1]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration,WDMAUDIO.Registration
+CopyFiles=SiS7012.CopyList, Uninstall.CopyList, A3D.CopyList
+AddReg=SiS7012.AddReg,SiS7012_NAMES.AddReg, SiS7012_OEM.AddReg, SPDIF_Disable.AddReg, NoMic2.AddReg, PCM0707.AddReg,Uninstall.AddReg
+
+
+[SiS7012.CopyList]
+sis7012.sys
+
+[A3D.CopyList]
+a3d.dll
+
+
+[SiS7012.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+;AddInterface=%KSCATEGORY_TOPOLOGY%,%KSNAME_Topology%,SiS7012.Interface.Topology
+;AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wavetable%,SiSAudioWDM.I.Wavetable
+;AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wavetable%,SiSAudioWDM.I.Wavetable
+
+[ASUS.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+[Compal.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+[DFI.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+[KDS.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+[Leadtek.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+[NEC.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+[Un0.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+[Un1.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+[Un2.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+[USI.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+[Mitac.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+[ECS1.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+[GB1.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_RENDER%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_CAPTURE%,%KSNAME_Wave%,SiS7012.Interface.Wave
+AddInterface=%KSCATEGORY_AUDIO%,%KSNAME_Topology%,SiS7012.Interface.Topology
+
+
+[SiS7012.Interface.Wave]
+AddReg=SiS7012.I.Wave.AddReg
+
+[SiS7012.I.Wave.AddReg]
+HKR,,CLSID,,%Proxy.CLSID%
+HKR,,FriendlyName,,%SiS7012.Wave.szPname%
+
+[SiS7012.Interface.Topology]
+AddReg=SiS7012.I.Topo.AddReg
+
+
+[SiS7012.I.Topo.AddReg]
+HKR,,CLSID,,%Proxy.CLSID%
+HKR,,FriendlyName,,%SiS7012.Topology.szPname%
+
+;[SiSAudioWDM.I.Wavetable]
+;AddReg=SiSAudioWDM.I.WTBL.AddReg
+
+
+
+;[SiSAudioWDM.I.WTBL.AddReg]
+;HKR,,FriendlyName,,%SiSAudioWDM.Wavetable.szPname%
+;HKR,,CLSID,,%Proxy.CLSID%
+
+
+
+[SiS7012.AddReg]
+HKR,,AssociatedFilters,,"wdmaud,swmidi,redbook"
+HKR,,Driver,,sis7012.sys
+HKR,,NTMPDriver,,"sis7012.sys,sbemul.sys"
+
+HKR,Drivers,SubClasses,,"wave,midi,mixer,aux"
+
+HKR,Drivers\wave\wdmaud.drv,Driver,,wdmaud.drv
+HKR,Drivers\midi\wdmaud.drv,Driver,,wdmaud.drv
+HKR,Drivers\mixer\wdmaud.drv,Driver,,wdmaud.drv
+HKR,Drivers\aux\wdmaud.drv,Driver,,wdmaud.drv
+
+HKR,Drivers\wave\wdmaud.drv,Description,,%SiS7012.DeviceDesc%
+HKR,Drivers\midi\wdmaud.drv, Description,,%WDM_MIDI%
+HKR,Drivers\mixer\wdmaud.drv,Description,,%SiS7012.DeviceDesc%
+HKR,Drivers\aux\wdmaud.drv,Description,,%SiS7012.DeviceDesc%
+
+HKCR,A3d,,,"A3d Object"
+HKCR,A3d\CLSID,,,{d8f1eee0-f634-11cf-8700-00a0245d918b}
+HKCR,CLSID\{d8f1eee0-f634-11cf-8700-00a0245d918b},,,"A3d Object"
+HKCR,CLSID\{d8f1eee0-f634-11cf-8700-00a0245d918b}\InprocServer32,,,a3d.dll
+HKCR,CLSID\{d8f1eee0-f634-11cf-8700-00a0245d918b}\InprocServer32,"ThreadingModel",,"Apartment"
+
+
+[SiS7012.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[ASUS.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[Compal.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[DFI.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[KDS.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[Leadtek.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[NEC.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[Un0.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[Un1.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[Un2.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[USI.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[Mitac.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[ECS1.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+[GB1.Services]
+AddService = SiS7012, 0x00000002, SiS7012_Service_Inst
+
+
+[SiS7012_Service_Inst]
+DisplayName   = %SiS7012.SvcDesc%
+ServiceType   = 1                  ; SERVICE_KERNEL_DRIVER
+StartType     = 3                  ; SERVICE_DEMAND_START
+ErrorControl  = 1                  ; SERVICE_ERROR_NORMAL
+ServiceBinary = %10%\system32\drivers\sis7012.sys
+
+
+[SiS7012_NAMES.AddReg]
+;; Nodes
+HKLM,%MediaCategories%\%SISGUID.PhoneVolume%,Name,,%SISNode.PhoneVolume%
+HKLM,%MediaCategories%\%SISGUID.PhoneVolume%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.PhoneMute%,Name,,%SISNode.PhoneMute%
+HKLM,%MediaCategories%\%SISGUID.PhoneMute%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.LineInMute%,Name,,%SISNode.LineInMute%
+HKLM,%MediaCategories%\%SISGUID.LineInMute%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.MainMix%,Name,,%SISNode.MainMix%
+HKLM,%MediaCategories%\%SISGUID.MainMix%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.3DBypass%,Name,,%SISNode.3DBypass%
+HKLM,%MediaCategories%\%SISGUID.3DBypass%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.3DEnable%,Name,,%SISNode.3DEnable%
+HKLM,%MediaCategories%\%SISGUID.3DEnable%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.BeepMix%,Name,,%SISNode.BeepMix%
+HKLM,%MediaCategories%\%SISGUID.BeepMix%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.HPVolume%,Name,,%SISNode.HPVolume%
+HKLM,%MediaCategories%\%SISGUID.HPVolume%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.HPMute%,Name,,%SISNode.HPMute%
+HKLM,%MediaCategories%\%SISGUID.HPMute%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.MonoOutSelect%,Name,,%SISNode.MonoOutSelect%
+HKLM,%MediaCategories%\%SISGUID.MonoOutSelect%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.WaveInSelect%,Name,,%SISNode.WaveInSelect%
+HKLM,%MediaCategories%\%SISGUID.WaveInSelect%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.MasterInVolume%,Name,,%SISNode.MasterInVolume%
+HKLM,%MediaCategories%\%SISGUID.MasterInVolume%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.MasterInMute%,Name,,%SISNode.MasterInMute%
+HKLM,%MediaCategories%\%SISGUID.MasterInMute%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.MicInVolume%,Name,,%SISNode.MicInVolume%
+HKLM,%MediaCategories%\%SISGUID.MicInVolume%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.MicInMute%,Name,,%SISNode.MicInMute%
+HKLM,%MediaCategories%\%SISGUID.MicInMute%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.SimulStereo%,Name,,%SISNode.SimulStereo%
+HKLM,%MediaCategories%\%SISGUID.SimulStereo%,Display,1,00,00,00,00
+;;Add for W2000 080601
+HKLM,%MediaCategories%\%SISGUID.SurroundVolume%,Name,,%SISNode.SurroundVolume%
+HKLM,%MediaCategories%\%SISGUID.SurroundVolume%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.SurroundMute%,Name,,%SISNode.SurroundMute%
+HKLM,%MediaCategories%\%SISGUID.SurroundMute%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.CenterVolume%,Name,,%SISNode.CenterVolume%
+HKLM,%MediaCategories%\%SISGUID.CenterVolume%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.CenterMute%,Name,,%SISNode.CenterMute%
+HKLM,%MediaCategories%\%SISGUID.CenterMute%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.LFEVolume%,Name,,%SISNode.LFEVolume%
+HKLM,%MediaCategories%\%SISGUID.LFEVolume%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.LFEMute%,Name,,%SISNode.LFEMute%
+HKLM,%MediaCategories%\%SISGUID.LFEMute%,Display,1,00,00,00,00
+
+HKLM,%MediaCategories%\%SISGUID.Surround%,Name,,%SISPin.Surround%
+HKLM,%MediaCategories%\%SISGUID.Surround%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.Center%,Name,,%SISPin.Center%
+HKLM,%MediaCategories%\%SISGUID.Center%,Display,1,00,00,00,00
+HKLM,%MediaCategories%\%SISGUID.LFE%,Name,,%SISPin.LFE%
+HKLM,%MediaCategories%\%SISGUID.LFE%,Display,1,00,00,00,00
+
+HKLM,%MediaCategories%\%SISGUID.MasterOut%,Name,,%SISPin.MASTEROUT%
+HKLM,%MediaCategories%\%SISGUID.MasterOut%,Display,1,00,00,00,00
+
+;HKLM,%MediaCategories%\%SiSGUID.20db%,Name,,%SiSPin.20db%
+;HKLM,%MediaCategories%\%SiSGUID.20db%,Display,1,00,00,00,00
+;;added by Albert Lee on Dec 7
+;HKLM,%MediaCategories%\%SiSGUID.MICSEL%,Name,,%SiSPin.MICSEL%
+;HKLM,%MediaCategories%\%SiSGUID.MICSEL%,Display,1,00,00,00,00
+;;added by Albert Lee on Dec 9
+;HKLM,%MediaCategories%\%SiSGUID.LOUDNESS%,Name,,%SiSPin.LOUDNESS%
+;HKLM,%MediaCategories%\%SiSGUID.LOUDNESS%,Display,1,00,00,00,00
+;;added by Albert Lee on Dec 9
+;HKLM,%MediaCategories%\%SiSGUID.BASS%,Name,,%SiSPin.BASS%
+;HKLM,%MediaCategories%\%SiSGUID.BASS%,Display,1,00,00,00,00
+;;added by Albert Lee on Dec 9
+;HKLM,%MediaCategories%\%SiSGUID.TREBLE%,Name,,%SiSPin.TREBLE%
+;HKLM,%MediaCategories%\%SiSGUID.TREBLE%,Display,1,00,00,00,00
+;;added by Albert Lee on Dec 10
+;HKLM,%MediaCategories%\%SiSGUID.S3DDEPTHVOLUME%,Name,,%SiSPin.S3DDEPTHVOLUME%
+;HKLM,%MediaCategories%\%SiSGUID.S3DDEPTHVOLUME%,Display,1,00,00,00,00
+;;added by Albert Lee on Dec 10
+;HKLM,%MediaCategories%\%SiSGUID.S3DDEPTHMUTE%,Name,,%SiSPin.S3DDEPTHMUTE%
+;HKLM,%MediaCategories%\%SiSGUID.S3DDEPTHMUTE%,Display,1,00,00,00,00
+;;added by Albert Lee on Dec 13
+;HKLM,%MediaCategories%\%T2AUDIOGUID.3DCENTER%,Name,,%T2AUDIOPin.3DCENTER%
+;HKLM,%MediaCategories%\%T2AUDIOGUID.3DCENTER%,Display,1,00,00,00,00
+;;added by Albert Lee on Dec 10
+;HKLM,%MediaCategories%\%SiSGUID.S3DCENTERVOLUME%,Name,,%SiSPin.S3DCENTERVOLUME%
+;HKLM,%MediaCategories%\%SiSGUID.S3DCENTERVOLUME%,Display,1,00,00,00,00
+;;added by Albert Lee on Jan 18
+;HKLM,%MediaCategories%\%SiSGUID.20dbout%,Name,,%SiSPin.20dbout%
+;HKLM,%MediaCategories%\%SiSGUID.20dbout%,Display,1,00,00,00,00
+
+;HKLM,%MediaCategories%\%SiSGUID.MICSELOUT%,Name,,%SiSPin.MICSELOUT%
+;HKLM,%MediaCategories%\%SiSGUID.MICSELOUT%,Display,1,00,00,00,00
+
+[SiS7012_OEM.AddReg]
+;;Default register value at driver startup
+;;Uncomment some one of the lines if you want to overwrite the default setting
+;;The value in these outcommented lines is the driver default. You can change
+;;the register values (and uncomment the line) to overwrite the driver default.
+;;low byte comes first, values are hexadezimal.
+HKR,Settings,MasterVolume,1,0,0         ;0dB
+;HKR,Settings,HeadphoneVolume,1,0,0             ;0dB
+;HKR,Settings,MonooutVolume,1,0,0               ;0dB
+;HKR,Settings,ToneControls,1,F,F                ;bypass
+;HKR,Settings,BeepVolume,1,0,0                  ;0dB
+;HKR,Settings,PhoneVolume,1,8,80                ;muted
+HKR,Settings,MicVolume,1,8,80                   ;muted
+HKR,Settings,LineInVolume,1,8,8         ;0dB
+HKR,Settings,CDVolume,1,8,8                     ;0dB
+HKR,Settings,VideoVolume,1,8,8                  ;0dB
+HKR,Settings,AUXVolume,1,8,8                    ;0dB
+HKR,Settings,WaveOutVolume,1,8,8                ;0dB. This register is never touched by the system.
+HKR,Settings,RecordSelect,1,4,4         ;select LiniIn
+HKR,Settings,RecordGain,1,0,0                   ;0dB
+HKR,Settings,RecordGainMic,1,0,0                ;0dB
+;HKR,Settings,GeneralPurpose,1,0,0              ;pre 3D, 3D off, loudness off, mono=mix, mic1
+;HKR,Settings,3DControl,1,0,0                   ;0%
+;HKR,Settings,PowerDown,1,0,0                   ;no power down
+
+;;Configuration
+;;You can disable some of the input lines by outcommenting some of the lines
+;;below. This could be necessary if you have a AC97 codec on board that for
+;;example supports Video input, but you don't have the Video input accessable
+;;for the user (no plug in).
+;HKR,Settings,DisablePCBeep,1,1
+;HKR,Settings,DisablePhone,1,1
+;HKR,Settings,DisableMic2,1,1
+;HKR,Settings,DisableVideo,1,1
+;HKR,Settings,DisableAUX,1,1
+;HKR,Settings,DisableHeadphone,1,1
+HKR,Settings,DisableMonoOut,1,1
+HKR,Settings,DisableMicIn,1,1
+;HKR,Settings,DisableMic,1,1            ;disables all MIC lines, including MIC record.
+;HKR,Settings,DisableLineIn,1,1
+;HKR,Settings,DisableCD,1,1
+
+
+;;added by Albert Lee on Jan 18
+;;in order to configure the the option feature of the codec.
+;HKR,Settings,Switch,1,0
+;HKR,Settings,3DDepth,1,1
+;HKR,Settings,3DCenter,1,1
+;HKR,Settings,Bass,1,1
+;HKR,Settings,Treble,1,1
+;HKR,Settings,MIC2,1,1
+;HKR,Settings,Loudness,1,1
+;HKR,Settings,FirstTime,1,1,0
+;HKR,Settings,20dB,1,1,0
+
+[SPDIF_Disable.AddReg]
+HKR,Settings,SPDIF,1,0
+
+[SPDIF_7012.AddReg]
+HKR,Settings,SPDIF,1,1
+
+[SPDIF_CODEC.AddReg]
+HKR,Settings,SPDIF,1,2
+
+[NoMic2.AddReg]
+HKR,Settings,DisableMic2,1,1
+
+[NoHph.AddReg]
+HKR,Settings,DisableHeadphone,1,1
+
+[Set20db.AddReg]
+HKR,Settings,MicVolume,1,48,80			;muted enable 20db
+
+[MutePCBeep.AddReg]
+HKR,Settings,BeepVolume,1,0,80                  ;0dB
+
+[PCM0707.AddReg]
+HKR,Settings,WaveOutVolume,1,7,7                ;0dB. This register is never touched by the system.
+
+
+[Strings]
+SiSMfg="Silicon Integrated Systems Corp.(1.03c.00)"
+SiS7012.DeviceDesc="SiS 7012 Audio Driver "
+SourceDiskName="SiS 7012 WDM Driver Disk"
+
+
+
+SiS7012.Wave.szPname="SiS 7012 Wave"
+SiS7012.Topology.szPname="SiS 7012 Mixer"
+WDM_MIDI="SiS Audio Driver"
+;SiSAudioWDM.Wavetable.szPname="SiS Wavetable"
+
+MediaCategories="SYSTEM\CurrentControlSet\Control\MediaCategories"
+
+Proxy.CLSID="{17CCA71B-ECD7-11D0-B908-00A0C9223196}"
+KSCATEGORY_AUDIO="{6994AD04-93EF-11D0-A3CC-00A0C9223196}"
+KSCATEGORY_RENDER="{65E8773E-8F56-11D0-A3B9-00A0C9223196}"
+KSCATEGORY_CAPTURE="{65E8773D-8F56-11D0-A3B9-00A0C9223196}"
+;KSCATEGORY_TOPOLOGY="{DDA54A40-1E4C-11D1-A050-405705C10000}"
+KSNAME_Wave="Wave"
+KSNAME_Topology="Topology"
+;KSNAME_FMSynth="FMSynth"
+;KSNAME_Wavetable="Wavetable"
+
+
+SiS7012.SvcDesc = "Service for AC'97 Sample Driver (WDM)"
+
+
+;; Nodes (non-localizeable)
+SISGUID.PhoneVolume     ="{4D9F4369-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.PhoneMute       ="{4D9F436A-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.LineInMute      ="{4D9F4373-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.MainMix         ="{4D9F437D-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.3DBypass        ="{4D9F4380-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.3DEnable        ="{B8280A94-8467-4AD0-9341-77C82E674540}"
+SISGUID.BeepMix         ="{4D9F4381-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.HPVolume        ="{4D9F4387-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.HPMute          ="{4D9F4388-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.MonoOutSelect   ="{4D9F438B-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.WaveInSelect    ="{4D9F4390-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.MasterInVolume  ="{4D9F4391-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.MasterInMute    ="{4D9F4392-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.MicInVolume     ="{4D9F4394-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.MicInMute       ="{4D9F4395-11DA-4634-9CE9-51FDB77AD05C}"
+SISGUID.SimulStereo     ="{05A4CC26-47D0-4AFA-901E-8342C638B6C0}"
+SISGUID.SurroundVolume  ="{AB46F5DC-24E1-48cc-A18F-737ED883DC79}"
+SISGUID.SurroundMute    ="{BCD62494-232C-4035-B478-DDD61A6ACF0A}"
+SISGUID.CenterVolume    ="{2813A57D-5F10-425C-9365-E0B2BA3678F8}"
+SISGUID.CenterMute      ="{70B9CD07-8BBB-4ef6-A138-1C801DB056D0}"
+SISGUID.LFEVolume       ="{DFBB9EC8-9132-493e-AF6C-A574A9876292}"
+SISGUID.LFEMute         ="{C94D7210-ABB0-43aa-9762-C6276B08BA8B}"
+
+SISGUID.Surround        ="{DC9FBA85-20B2-4aef-B805-EACEE250406F}"
+SISGUID.Center          ="{015F727F-90D2-4d7f-AB8F-3139801D0947}"
+SISGUID.LFE             ="{6C498C94-68AF-4eca-A1C7-159B778364D5}"
+
+SISGUID.MasterOut       ="{2AE18915-AE3A-4561-977A-A5F3905A46B9}"
+
+
+
+;; Nodes (localizeable)
+SISNode.PhoneVolume     ="Phone Volume"
+SISNode.PhoneMute       ="Phone Mute"
+SISNode.LineInMute      ="Line In Mute"
+SISNode.MainMix         ="Main Mix"
+SISNode.3DBypass        ="3D Bypass"
+SISNode.3DEnable        ="3D Enable"
+SISNode.BeepMix         ="Beep Mix"
+SISNode.HPVolume        ="Headphone Volume"
+SISNode.HPMute          ="Headphone Mute"
+SISNode.MonoOutSelect   ="Mono Out Select"
+SISNode.WaveInSelect    ="Wave In Select"
+SISNode.MasterInVolume  ="Wave In Volume"
+SISNode.MasterInMute    ="Wave In Mute"
+SISNode.MicInVolume     ="Mic In Volume"
+SISNode.MicInMute       ="Mic In Mute"
+SISNode.SimulStereo     ="Simulated Stereo"
+SISNode.SurroundVolume  ="Rear Speaker Volume"
+SISNode.SurroundMute    ="Rear Speaker Mute"
+SISNode.CenterVolume    ="Center Volume"
+SISNode.CenterMute      ="Center Mute"
+SISNode.LFEVolume       ="Subwoofer Volume"
+SISNode.LFEMute         ="Subwoofer Mute"
+;; Pins
+SiSPin.Surround         ="Rear Speaker"
+SiSPin.Center           ="Center"
+SiSPin.LFE              ="Subwoofer"
+
+SISPin.MasterOut       ="Volume Control"
+
+KEY_UNINSTALL="Software\Microsoft\Windows\CurrentVersion\Uninstall\SiS7012"
+
+
+[Uninstall.CopyList]
+uninst2k.exe
+
+[Uninstall.AddReg]
+HKLM,%KEY_UNINSTALL%,DisplayName,0,"SiS Audio Driver"
+HKLM,%KEY_UNINSTALL%,UninstallString,0,"%24%\Progra~1\SiS7012\Uninst\uninst2k.exe PCI\VEN_1039&DEV_7012"
